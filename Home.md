@@ -1,0 +1,7 @@
+http://www.perlagrp.com
+Having served as an apprentice A.V. Technician in a Music recording facility, in the early 80's, it was a breeding ground for not only his musical appetite, himself being an accomplished drummer for some 15 years, but also for his entrepreneurial desires. At the age of 19, Charles D'Alberto ventured out and started his first business, Frontline Sound Studios, and within 3 years of opening it became the largest and most sought after sound studio in the southern hemisphere with an operation spanning over 25,000sqft.
+
+In 1994, after more than 10 years running Frontline, Charles decided it was time to get out of the industry, after seeing firsthand the decline of the studio industry due to the new Digital Age of recordings. He spent time over the next 3 years successfully trading the stock markets, and also devoting time to one of his keen hobbies, Schutzhund training. Again not being one satisfied with the training alone, he swiftly built this into a successful K-9 Security business specializing in corporate events such as concerts, raves, outdoor events, etc…. This business was sold in 2000.
+
+These days Charles has a new found passion, in line with his passion for building companies, and that is flying helicopters. Now a fully qualified pilot, Charles is able to marry his needs to fly along with his business goals by promoting the new 'AK1-3' helicopter discovered by Charles in 2007.
+
